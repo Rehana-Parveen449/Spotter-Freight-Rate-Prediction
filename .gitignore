@@ -1,0 +1,9 @@
+data/train-test.csv
+data/validation.csv
+data/validation-predictions-template.csv
+data/december-chart-inputs.csv
+*.pdf
+score.py
+readme.md
+__pycache__/
+.venv/
